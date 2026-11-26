@@ -1,0 +1,19 @@
+Benfica EstadioDaLuz 65000 200000 250000000 600000 BrunoLage
+Porto Dragao 52000 200000 230000000 550000 VitorBruno
+Sporting Alvalade 50000 150000 180000000 500000 JoaoPereira
+Braga MunicipalBraga 30000 31000 120000000 400000 CarlosCarvalhal
+SantaClara SaoMiguel 12000 8000 50000000 200000 VascoMatos
+Vitoria AfonsoHenriques 30000 15000 150000000 300000 RuiBorges
+Moreirense Comendador 8000 5000 30000000 100000 CesarPeixoto
+Famalicao MunicipalFama 12000 6000 80000000 250000 HugoOliveira
+CasaPia PinaManique 12500 4000 70000000 200000 JoaoPereira
+GilVicente CidadeDeBarcelos 12000 7000 40000000 150000 BrunoPinheiro
+RioAve EstadioRioAve 25000 10000 100000000 300000 Petit
+EstorilPraia AntonioCoimbraMota 10000 3000 20000000 100000 IanCathro
+EstrelaAmadora JoseGomes 20000 5000 60000000 150000 DinisDelgado
+Nacional Choupana 5000 3000 30000000 100000 TiagoMargarido
+AVS ClubeDesportivodasAves 10000 2000 40000000 80000 DanielRamos
+Boavista Bessa 28000 11000 120000000 450000 CristianoBacci
+Arouca MunicipalArouca 10000 2000 50000000 100000 VascoSeabra
+Farense SaoLuis 10000 3000 30000000 120000 TozeMarreco
+
